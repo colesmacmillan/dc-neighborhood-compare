@@ -1,8 +1,8 @@
 {
-  "osm_last_updated": "2026-04-21T21:49:14Z",
-  "osm_last_updated_label": "April 21, 2026",
-  "zillow_last_updated": "2026-03-31",
-  "zillow_last_updated_label": "2026-03-31",
+  "osm_last_updated": "2026-05-17T15:26:37Z",
+  "osm_last_updated_label": "May 17, 2026",
+  "zillow_last_updated": "2026-04-30",
+  "zillow_last_updated_label": "2026-04-30",
   "zillow_method": "Neighborhood rent estimates are scaled from Zillow Research ZORI monthly proxy geographies such as ZIP codes and Arlington County. This keeps rents directionally current without claiming exact block-by-block accuracy.",
   "update_note": "OpenStreetMap metrics refresh from OSM. Rent values are adjusted monthly using Zillow Research ZORI proxy geographies and should be treated as directional estimates.",
   "failures": [],
@@ -13,25 +13,25 @@
       "lon": -77.0059,
       "radius_m": 1200,
       "summary": "Modern waterfront area with newer buildings, a lively restaurant scene, and strong appeal for young professionals.",
-      "rent_1br": 2521,
-      "rent_2br": 3986,
-      "rent_3br": 5326,
+      "rent_1br": 2515,
+      "rent_2br": 3977,
+      "rent_3br": 5314,
       "rent_proxy": {
         "source": "Zillow Research ZORI proxy",
         "kind": "zip",
         "region": "20003",
         "state": "DC",
-        "latest_value": 2521,
-        "as_of": "2026-03-31",
+        "latest_value": 2515,
+        "as_of": "2026-04-30",
         "status": "updated"
       },
       "metrics": {
-        "food_density": 42.2,
+        "food_density": 42.4,
         "nightlife_density": 4.9,
         "grocery_density": 2.4,
         "green_density": 30.9,
-        "transit_density": 12.8,
-        "metro_stops": 2
+        "transit_density": 18.6,
+        "metro_stops": 5
       }
     },
     {
@@ -40,25 +40,25 @@
       "lon": -77.0033,
       "radius_m": 1200,
       "summary": "Fast-growing and apartment-heavy with strong Metro access, coworking energy, and lots of casual food options.",
-      "rent_1br": 2281,
-      "rent_2br": 3637,
-      "rent_3br": 4855,
+      "rent_1br": 2288,
+      "rent_2br": 3648,
+      "rent_3br": 4870,
       "rent_proxy": {
         "source": "Zillow Research ZORI proxy",
         "kind": "zip",
         "region": "20002",
         "state": "DC",
-        "latest_value": 2281,
-        "as_of": "2026-03-31",
+        "latest_value": 2288,
+        "as_of": "2026-04-30",
         "status": "updated"
       },
       "metrics": {
-        "food_density": 44.2,
-        "nightlife_density": 6.2,
+        "food_density": 44.0,
+        "nightlife_density": 6.4,
         "grocery_density": 5.3,
         "green_density": 16.8,
-        "transit_density": 23.4,
-        "metro_stops": 3
+        "transit_density": 45.8,
+        "metro_stops": 4
       }
     },
     {
@@ -67,16 +67,16 @@
       "lon": -77.0502,
       "radius_m": 1200,
       "summary": "Central and practical with easy downtown access, Metro convenience, and a quieter feel than the nightlife-heavy areas.",
-      "rent_1br": 3165,
-      "rent_2br": 4965,
-      "rent_3br": 6572,
+      "rent_1br": 3238,
+      "rent_2br": 5080,
+      "rent_3br": 6724,
       "rent_proxy": {
         "source": "Zillow Research ZORI proxy",
         "kind": "zip",
         "region": "20037",
         "state": "DC",
-        "latest_value": 3165,
-        "as_of": "2026-03-31",
+        "latest_value": 3238,
+        "as_of": "2026-04-30",
         "status": "updated"
       },
       "metrics": {
@@ -84,8 +84,8 @@
         "nightlife_density": 10.6,
         "grocery_density": 3.3,
         "green_density": 45.8,
-        "transit_density": 19.5,
-        "metro_stops": 2
+        "transit_density": 36.7,
+        "metro_stops": 4
       }
     },
     {
@@ -94,25 +94,25 @@
       "lon": -77.0424,
       "radius_m": 1200,
       "summary": "Social, energetic, and nightlife-focused with dense dining options and a strong weekend scene.",
-      "rent_1br": 2587,
-      "rent_2br": 4119,
-      "rent_3br": 5551,
+      "rent_1br": 2622,
+      "rent_2br": 4176,
+      "rent_3br": 5627,
       "rent_proxy": {
         "source": "Zillow Research ZORI proxy",
         "kind": "zip",
         "region": "20009",
         "state": "DC",
-        "latest_value": 2587,
-        "as_of": "2026-03-31",
+        "latest_value": 2622,
+        "as_of": "2026-04-30",
         "status": "updated"
       },
       "metrics": {
-        "food_density": 68.3,
+        "food_density": 67.9,
         "nightlife_density": 14.8,
         "grocery_density": 7.7,
         "green_density": 10.8,
-        "transit_density": 13.4,
-        "metro_stops": 1
+        "transit_density": 32.7,
+        "metro_stops": 2
       }
     },
     {
@@ -121,25 +121,25 @@
       "lon": -77.091,
       "radius_m": 1800,
       "summary": "Clean, structured, and consistently popular with post-grad professionals who want convenience and a slightly calmer feel.",
-      "rent_1br": 2620,
-      "rent_2br": 4191,
-      "rent_3br": 5665,
+      "rent_1br": 2662,
+      "rent_2br": 4258,
+      "rent_3br": 5755,
       "rent_proxy": {
         "source": "Zillow Research ZORI proxy",
         "kind": "county",
         "region": "Arlington County",
         "state": "VA",
-        "latest_value": 2620,
-        "as_of": "2026-03-31",
+        "latest_value": 2662,
+        "as_of": "2026-04-30",
         "status": "updated"
       },
       "metrics": {
-        "food_density": 24.5,
-        "nightlife_density": 2.6,
+        "food_density": 24.1,
+        "nightlife_density": 1.8,
         "grocery_density": 2.8,
-        "green_density": 16.6,
-        "transit_density": 14.2,
-        "metro_stops": 3
+        "green_density": 27.2,
+        "transit_density": 28.5,
+        "metro_stops": 5
       }
     },
     {
@@ -148,25 +148,25 @@
       "lon": -77.1113,
       "radius_m": 1200,
       "summary": "A growing Arlington hub with modern buildings, strong Metro access, and an easy balance of convenience and nightlife.",
-      "rent_1br": 2821,
-      "rent_2br": 4479,
-      "rent_3br": 6011,
+      "rent_1br": 2834,
+      "rent_2br": 4500,
+      "rent_3br": 6039,
       "rent_proxy": {
         "source": "Zillow Research ZORI proxy",
         "kind": "zip",
         "region": "22203",
         "state": "VA",
-        "latest_value": 2821,
-        "as_of": "2026-03-31",
+        "latest_value": 2834,
+        "as_of": "2026-04-30",
         "status": "updated"
       },
       "metrics": {
-        "food_density": 24.1,
+        "food_density": 24.3,
         "nightlife_density": 0.4,
         "grocery_density": 2.7,
-        "green_density": 6.4,
-        "transit_density": 16.1,
-        "metro_stops": 1
+        "green_density": 6.6,
+        "transit_density": 34.3,
+        "metro_stops": 2
       }
     },
     {
@@ -175,25 +175,25 @@
       "lon": -77.0434,
       "radius_m": 1200,
       "summary": "Central, polished, and highly walkable with strong dining options, classic DC housing stock, and convenient access across the city.",
-      "rent_1br": 2395,
-      "rent_2br": 3789,
-      "rent_3br": 5088,
+      "rent_1br": 2418,
+      "rent_2br": 3826,
+      "rent_3br": 5138,
       "rent_proxy": {
         "source": "Zillow Research ZORI proxy",
         "kind": "zip",
         "region": "20036",
         "state": "DC",
-        "latest_value": 2395,
-        "as_of": "2026-03-31",
+        "latest_value": 2418,
+        "as_of": "2026-04-30",
         "status": "updated"
       },
       "metrics": {
-        "food_density": 124.2,
+        "food_density": 123.3,
         "nightlife_density": 22.1,
         "grocery_density": 6.0,
         "green_density": 24.5,
-        "transit_density": 26.7,
-        "metro_stops": 1
+        "transit_density": 50.4,
+        "metro_stops": 5
       }
     }
   ]
